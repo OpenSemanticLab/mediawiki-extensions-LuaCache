@@ -12,6 +12,7 @@ function LuaCache.setupInterface()
 	LuaCache.setupInterface = nil
 	-- Store the mw_interface global
 	php = mw_interface
+	LuaCache.php = php
 	mw_interface = nil
 
 	-- Register this library in the "mw" global
